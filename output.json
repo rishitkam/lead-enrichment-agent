@@ -3,7 +3,7 @@
     "domain": "postman.com",
     "status": "success",
     "company_name": "Postman",
-    "company_overview": "Postman is an API platform that simplifies each step of the API lifecycle and streamlines collaboration for building and using APIs. The platform provides tools for API discovery, testing, mocking, monitoring, CI integration, performance testing, and AI-enabled agent capabilities.",
+    "company_overview": "Postman is an API platform for building and using APIs. It simplifies each step of the API lifecycle and streamlines collaboration.",
     "target_audience": "developers building and testing APIs",
     "contact_points": [
       "help@postman.com",
@@ -13,24 +13,24 @@
     "leadership": [
       {
         "name": "Abhinav Asthana",
-        "role": "CEO and co-founder",
+        "role": "CEO/Co-Founder",
         "linkedin_url": "https://www.linkedin.com/in/abhinavasthana",
         "source": "website",
-        "linkedin_source": "search"
+        "linkedin_source": "website"
       },
       {
         "name": "Ankit Sobti",
-        "role": "co-founder",
+        "role": "CTO/Co-Founder",
         "linkedin_url": "https://www.linkedin.com/in/ankit-sobti",
         "source": "website",
-        "linkedin_source": "search"
+        "linkedin_source": "website"
       },
       {
         "name": "Abhijit Kane",
-        "role": "co-founder",
+        "role": "Product Architect/Co-Founder",
         "linkedin_url": "https://www.linkedin.com/in/abhijitkane",
         "source": "website",
-        "linkedin_source": "search"
+        "linkedin_source": "website"
       }
     ],
     "data_confidence_score": 0.98,
@@ -39,23 +39,24 @@
       "https://www.postman.com/company/about-postman",
       "https://www.postman.com/company/contact-sales",
       "https://www.postman.com/company/contact-us",
-      "https://www.postman.com/pricing"
+      "https://www.postman.com/pricing",
+      "https://www.postman.com/company/press-media"
     ],
     "errors": [],
     "usage": {
       "llm_calls": 4,
-      "input_tokens": 9640,
-      "output_tokens": 487,
-      "search_calls": 3,
-      "estimated_llm_cost_usd": 0.002771
+      "input_tokens": 9491,
+      "output_tokens": 432,
+      "search_calls": 0,
+      "estimated_llm_cost_usd": 0.002701
     }
   },
   {
     "domain": "supabase.com",
     "status": "success",
     "company_name": "Supabase",
-    "company_overview": "Supabase provides a full Postgres database platform with built-in authentication, realtime data, storage, edge functions, and vector embeddings. It offers instant REST APIs and developer tools to help teams build and scale applications quickly.",
-    "target_audience": "developers building applications who need a Postgres backend with integrated auth, realtime, storage, and serverless functions",
+    "company_overview": "Supabase provides a Postgres-based development platform offering database, authentication, realtime, storage, edge functions and vector search as a unified backend. It is open-source and aims to let developers build applications quickly without managing servers.",
+    "target_audience": "developers building full-stack applications",
     "contact_points": [
       "abuse@supabase.com",
       "help-events@supabase.com",
@@ -79,7 +80,7 @@
         "linkedin_source": "search"
       }
     ],
-    "data_confidence_score": 0.76,
+    "data_confidence_score": 0.82,
     "pages_crawled": [
       "https://supabase.com",
       "https://supabase.com/company",
@@ -91,17 +92,17 @@
     "usage": {
       "llm_calls": 5,
       "input_tokens": 8473,
-      "output_tokens": 444,
+      "output_tokens": 522,
       "search_calls": 3,
-      "estimated_llm_cost_usd": 0.002449
+      "estimated_llm_cost_usd": 0.002488
     }
   },
   {
     "domain": "vapi.ai",
     "status": "success",
     "company_name": "Vapi",
-    "company_overview": "Vapi offers a platform for building, deploying, and managing voice AI agents with real-time monitoring and enterprise-grade configurability. The service provides infrastructure handling, scalability, and compliance features for businesses.",
-    "target_audience": "builders creating voice AI agents for enterprise use",
+    "company_overview": "Vapi provides a platform for building, deploying, and managing voice AI agents, handling infrastructure, monitoring, and compliance. It targets enterprise customers needing scalable, low-latency voice interactions across use cases like support and lead qualification.",
+    "target_audience": "Enterprises building voice AI agents for customer support, lead qualification, and other use cases",
     "contact_points": [
       "support@vapi.ai"
     ],
@@ -121,7 +122,7 @@
         "linkedin_source": "search"
       }
     ],
-    "data_confidence_score": 0.82,
+    "data_confidence_score": 0.92,
     "pages_crawled": [
       "https://vapi.ai",
       "https://vapi.ai/sales",
@@ -137,10 +138,10 @@
     ],
     "usage": {
       "llm_calls": 5,
-      "input_tokens": 6726,
-      "output_tokens": 487,
+      "input_tokens": 6737,
+      "output_tokens": 533,
       "search_calls": 3,
-      "estimated_llm_cost_usd": 0.002191
+      "estimated_llm_cost_usd": 0.002227
     }
   }
 ]
