@@ -87,21 +87,7 @@ python -m pytest                                  # offline tests, no keys neede
 
 ## How it works
 
-```mermaid
-flowchart TD
-    A[Company domain] --> B[Open homepage in headless Chromium]
-    B --> C[Find and rank internal links]
-    C --> D{Agent picks pages}
-    D -->|visit_pages| E[Fetch, clean, collect emails]
-    E --> D
-    D -->|finish or budget used| F[Build context within token budget]
-    D -.->|LLM fails| G[Visit top-ranked links]
-    G --> F
-    F --> H[LLM extraction with strict schema]
-    H --> I[Drop anything not in the source]
-    I --> J[Search for missing founders and LinkedIn URLs]
-    J --> K[Score and save to output.json]
-```
+<p align="center"><img src="docs/architecture.png" width="520" alt="Flow: homepage, link ranking, agent-chosen pages, cleaned context, LLM extraction, source checks, search, scored output"></p>
 
 | Module | Responsibility |
 |---|---|
