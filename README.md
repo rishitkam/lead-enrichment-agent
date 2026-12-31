@@ -12,7 +12,7 @@
 ![Tests](https://img.shields.io/badge/tests-33%20passing-2DA44E)
 ![Cost](https://img.shields.io/badge/LLM%20cost-under%20%240.003%20per%20domain-0969DA)
 
-[Results](#results) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Edge cases](#edge-cases) · [Limitations](#limitations)
+[Results](#results) · [Demo](#demo) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Edge cases](#edge-cases) · [Limitations](#limitations)
 
 </div>
 
@@ -38,6 +38,14 @@ A real run on the three test domains. The full data is in [output.json](output.j
 </details>
 
 <sub>Images are rendered from the actual log and JSON.</sub>
+
+## Demo
+
+[![Watch the demo video](docs/demo-preview.png)](https://github.com/rishitkam/lead-enrichment-agent/blob/main/docs/demo.mp4)
+
+[Watch the demo](https://github.com/rishitkam/lead-enrichment-agent/blob/main/docs/demo.mp4)
+(2:45, no audio). It shows the repo and main code files, a live run on vapi.ai, the saved JSON,
+the results for all three domains, and a run with two bad domains that still completes.
 
 ## Features
 
