@@ -41,10 +41,10 @@ A real run on the three test domains. The full data is in [output.json](output.j
 
 ## Demo
 
-[![Watch the demo video](docs/demo-preview.png)](https://github.com/rishitkam/lead-enrichment-agent/blob/main/docs/demo.mp4)
+[![Watch the demo video](docs/demo-preview.png)](https://cdn.jsdelivr.net/gh/rishitkam/lead-enrichment-agent@main/docs/demo.mp4)
 
-[Watch the demo](https://github.com/rishitkam/lead-enrichment-agent/blob/main/docs/demo.mp4)
-(2:45, no audio). It shows the repo and main code files, a live run on vapi.ai, the saved JSON,
+[Watch the demo](https://cdn.jsdelivr.net/gh/rishitkam/lead-enrichment-agent@main/docs/demo.mp4)
+(2:45, no audio, [source file](docs/demo.mp4)). It shows the repo and main code files, a live run on vapi.ai, the saved JSON,
 the results for all three domains, and a run with two bad domains that still completes.
 
 ## Features
